@@ -459,7 +459,7 @@ function LocationPage({ onBack }) {
           </small>
         </div>
 
-        <h3>Banjara Hills, Hyderabad</h3>
+        <h3>Location details pending owner confirmation</h3>
       </div>
     </section>
   );

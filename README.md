@@ -39,7 +39,7 @@ The interface is intentionally clean, royal and heritage-inspired without reprod
 
 ## Information safety
 
-The public menu must contain only restaurant-approved information. Do not invent or infer unclear handwritten names, ingredients, prices, pack sizes, availability, phone numbers, addresses, awards, or historical claims.
+The public menu must contain only restaurant-approved information. The contact and location views currently remain placeholders; the repository must not publish an assumed address or phone number. Do not invent or infer unclear handwritten names, ingredients, prices, pack sizes, availability, phone numbers, addresses, awards, or historical claims.
 
 The current menu data was transcribed from the restaurant-provided menu photographs. Ingredient and allergen fields remain empty until the restaurant supplies the exact information.
 
@@ -117,3 +117,7 @@ For production HTTPS hosting, the service worker caches the app shell and same-o
 - Opening hours
 
 Do not publish placeholder values as if they were official restaurant information.
+
+## Interview walkthrough
+
+For a plain-language explanation of the customer journey, React/data structure, bilingual behavior, PWA caching and interview questions, see [docs/INTERVIEW_GUIDE.md](docs/INTERVIEW_GUIDE.md).
