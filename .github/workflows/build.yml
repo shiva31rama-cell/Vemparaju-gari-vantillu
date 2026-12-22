@@ -15,8 +15,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20
-          cache: npm
+          node-version: 22
+          # No lockfile is committed yet, so npm caching is intentionally disabled.
+
       - name: Install dependencies
         run: npm install
       - name: Build
